@@ -27,7 +27,7 @@ Content is written in Portuguese 🇧🇷, file names and commits in English.
 
 ## Stack in progress
 
-`Git` → `Linux` → `Python` → `FastAPI` → `Django` → `PostgreSQL`
+`Git` → `Linux` → `Python` → `FastAPI` → `PostgreSQL` → `Django`
 
 ---
 
